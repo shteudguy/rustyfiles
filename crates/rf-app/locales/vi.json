@@ -1603,7 +1603,6 @@
  "b2489267": "Không cài đặt thanh tác vụ nào của Windows bị thay đổi. Thanh tác vụ trở lại khi Dock dừng. Nếu Dock chết bất ngờ, một chương trình phụ nhỏ (rustyfiles-shellguard.exe) sẽ khôi phục nó trong một hai giây; nếu chương trình phụ không chạy, thanh tác vụ sẽ không bị ẩn chút nào.",
  "5d229a97": "Lệnh",
  "03ce689b": "Hiện Dock trên mọi màn hình",
- "cda3815c": "Với nhiều hơn một màn hình, mỗi màn hình có một Dock ở cuối: logo Bắt đầu và tìm kiếm, ứng dụng, đồng hồ và chuông. Thời tiết, biểu tượng khay và nút mạng, âm lượng vẫn ở Dock trên màn hình chính. Trên màn hình hẹp, ô tìm kiếm trở thành nút trước, sau đó chuông bị bỏ. Khi tắt, hoặc chỉ có một màn hình, Dock chỉ ở màn hình chính.",
  "6f1274ed": "Màn hình nào hiển thị ứng dụng nào",
  "2cb70287": "Mọi ứng dụng trên mọi màn hình: mỗi Dock hiển thị các ứng dụng đã ghim và mọi ứng dụng đang chạy. Trên màn hình có cửa sổ: ứng dụng đã ghim ở lại trên mọi Dock; ứng dụng đang chạy mà không được ghim chỉ hiện trên Dock của màn hình có cửa sổ của nó, và dấu đang chạy của ứng dụng đã ghim cũng chỉ hiện ở đó. Khi cửa sổ chuyển sang màn hình khác, ứng dụng của nó đi theo ở lần thay đổi danh sách tác vụ kế tiếp. Chỉ có tác dụng khi có nhiều hơn một màn hình và \"Hiện Dock trên mọi màn hình\" được bật.",
  "ada2ba5f": "Mọi ứng dụng trên mọi màn hình",

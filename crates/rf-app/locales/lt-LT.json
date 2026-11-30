@@ -1603,7 +1603,6 @@
  "b2489267": "Jokie „Windows“ užduočių juostos parametrai nekeičiami. Užduočių juosta sugrįžta, kai Dock sustoja. Jei Dock netikėtai mirtų, maža pagalbinė programa (rustyfiles-shellguard.exe) ją grąžina per sekundę ar dvi; jei pagalbinė programa neveikia, užduočių juosta neslepiama visai.",
  "5d229a97": "Komanda",
  "03ce689b": "Rodyti Dock kiekviename monitoriuje",
- "cda3815c": "Turint daugiau nei vieną monitorių, kiekvieno apačioje atsiranda Dock: Pradžios logotipas ir paieška, programos, laikrodis ir varpelis. Oras, dėklo piktogramos bei tinklo ir garso mygtukai lieka pagrindinio monitoriaus Dock. Siaurame monitoriuje paieškos laukas pirma tampa mygtuku, paskui dingsta varpelis. Išjungus arba su vienu monitoriumi, Dock yra tik pagrindiniame monitoriuje.",
  "6f1274ed": "Kuris monitorius kokias programas rodo",
  "2cb70287": "Visos programos kiekviename monitoriuje: kiekvienas Dock rodo prisegtas ir visas veikiančias programas. Monitoriuje, kuriame yra langas: prisegtos programos lieka kiekviename Dock; veikianti neprisegta programa rodoma tik to monitoriaus Dock, kuriame yra jos langas, o prisegtos programos veikimo žymė rodoma tik ten. Langui persikėlus į kitą monitorių, jo programa persikelia kartu kitą kartą pasikeitus užduočių sąrašui. Tai ką nors keičia tik su daugiau nei vienu monitoriumi ir įjungus „Rodyti Dock kiekviename monitoriuje“.",
  "ada2ba5f": "Visos programos kiekviename monitoriuje",

@@ -1603,7 +1603,6 @@
  "b2489267": "Żadne ustawienie paska zadań systemu Windows nie jest zmieniane. Pasek zadań wraca, gdy Dock się zatrzyma. Jeśli Dock nieoczekiwanie przestanie działać, mały program pomocniczy (rustyfiles-shellguard.exe) przywraca go w ciągu sekundy lub dwóch; jeśli program pomocniczy nie działa, pasek zadań nie jest w ogóle ukrywany.",
  "5d229a97": "Polecenie",
  "03ce689b": "Pokaż Dock na każdym monitorze",
- "cda3815c": "Przy więcej niż jednym monitorze każdy monitor ma Dock u dołu: logo Start i wyszukiwanie, aplikacje, zegar i dzwonek. Pogoda, ikony zasobnika oraz przyciski sieci i głośności pozostają w Docku na monitorze głównym. Na wąskim monitorze pole wyszukiwania najpierw staje się przyciskiem, potem znika dzwonek. Po wyłączeniu lub przy jednym monitorze Dock jest tylko na monitorze głównym.",
  "6f1274ed": "Który monitor pokazuje które aplikacje",
  "2cb70287": "Każda aplikacja na każdym monitorze: każdy Dock pokazuje przypięte aplikacje i każdą uruchomioną aplikację. Na monitorze, na którym jest okno: przypięte aplikacje pozostają w każdym Docku; uruchomiona aplikacja, która nie jest przypięta, pokazuje się tylko w Docku monitora, na którym jest jej okno, a znacznik uruchomienia przypiętej aplikacji pokazuje się tylko tam. Gdy okno przenosi się na inny monitor, jego aplikacja idzie za nim przy następnej zmianie listy zadań. Cokolwiek zmienia dopiero przy więcej niż jednym monitorze i włączonej opcji „Pokaż Dock na każdym monitorze”.",
  "ada2ba5f": "Każda aplikacja na każdym monitorze",

@@ -1603,7 +1603,6 @@
  "b2489267": "Nijedna postavka Windowsove programske trake ne mijenja se. Programska traka vraća se kad se Dock zaustavi. Ako Dock neočekivano stane, mali pomoćni program (rustyfiles-shellguard.exe) vraća je za sekundu-dvije; ako pomoćni program ne radi, programska traka se uopće ne skriva.",
  "5d229a97": "Naredba",
  "03ce689b": "Prikaži Dock na svakom monitoru",
- "cda3815c": "S više monitora svaki monitor dobiva Dock pri dnu: Start logotip i pretraživanje, aplikacije, sat i zvonce. Vrijeme, ikone programske trake te gumbi mreže i glasnoće ostaju u Docku na glavnom monitoru. Na uskom monitoru polje za pretraživanje prvo postaje gumb, a zatim nestaje zvonce. Kad je isključeno ili s jednim monitorom, Dock je samo na glavnom monitoru.",
  "6f1274ed": "Koji monitor prikazuje koje aplikacije",
  "2cb70287": "Sve aplikacije na svakom monitoru: svaki Dock prikazuje prikvačene i sve pokrenute aplikacije. Na monitoru na kojem je prozor: prikvačene aplikacije ostaju na svakom Docku; pokrenuta aplikacija koja nije prikvačena prikazuje se samo na Docku monitora na kojem je njezin prozor, a oznaka pokrenute prikvačene aplikacije prikazuje se samo tamo. Kad se prozor premjesti na drugi monitor, njegova aplikacija ide s njim pri sljedećoj promjeni popisa zadataka. Mijenja nešto samo s više od jednog monitora i uključenim „Prikaži Dock na svakom monitoru”.",
  "ada2ba5f": "Sve aplikacije na svakom monitoru",

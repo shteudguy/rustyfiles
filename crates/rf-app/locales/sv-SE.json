@@ -1603,7 +1603,6 @@
  "b2489267": "Ingen inställning för Windows aktivitetsfält ändras. Aktivitetsfältet kommer tillbaka när Dock stoppas. Om Dock dör oväntat tar ett litet hjälpprogram (rustyfiles-shellguard.exe) tillbaka det inom en sekund eller två. Om hjälpprogrammet inte körs döljs aktivitetsfältet inte alls.",
  "5d229a97": "Kommando",
  "03ce689b": "Visa Dock på varje skärm",
- "cda3815c": "Med fler än en skärm får varje skärm en Dock längst ned: Start-logotypen och sök, apparna, klockan och klockan-symbolen. Vädret, systemfältsikonerna och nätverks- och volymknapparna finns kvar i Dock på huvudskärmen. På en smal skärm blir sökfältet först en knapp, sedan försvinner klockan-symbolen. När det är av, eller med en skärm, finns Dock bara på huvudskärmen.",
  "6f1274ed": "Vilken skärm som visar vilka appar",
  "2cb70287": "Varje app på varje skärm: varje Dock visar de fästa apparna och varje app som körs. På skärmen där fönstret finns: fästa appar finns kvar på varje Dock. En app som körs men inte är fäst visas bara på Dock för skärmen där dess fönster finns, och en fäst apps körningsmarkering visas bara där. När ett fönster flyttas till en annan skärm följer dess app med vid nästa ändring av aktivitetslistan. Det ändrar bara något med fler än en skärm och ”Visa Dock på varje skärm” på.",
  "ada2ba5f": "Varje app på varje skärm",

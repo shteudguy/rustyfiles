@@ -1603,7 +1603,6 @@
  "b2489267": "Neviens Windows uzdevumjoslas iestatījums netiek mainīts. Uzdevumjosla atgriežas, kad Dock apstājas. Ja Dock negaidīti beidz darboties, neliela palīgprogramma (rustyfiles-shellguard.exe) to atjauno vienas vai divu sekunžu laikā; ja palīgprogramma nedarbojas, uzdevumjosla netiek paslēpta vispār.",
  "5d229a97": "Komanda",
  "03ce689b": "Rādīt Dock katrā monitorā",
- "cda3815c": "Ja monitoru ir vairāk nekā viens, katra monitora apakšā ir Dock: Sākuma logotips un meklēšana, lietotnes, pulkstenis un zvans. Laikapstākļi, paziņojumu apgabala ikonas un tīkla un skaļuma pogas paliek galvenā monitora Dock. Šaurā monitorā meklēšanas lauks vispirms kļūst par pogu, tad pazūd zvans. Ja izslēgts vai ar vienu monitoru, Dock ir tikai galvenajā monitorā.",
  "6f1274ed": "Kurš monitors rāda kurās lietotnes",
  "2cb70287": "Katra lietotne katrā monitorā: katrs Dock rāda piespraustās lietotnes un katru darbojošos lietotni. Monitorā, kurā ir logs: piespraustās lietotnes paliek katrā Dock; darbojoša lietotne, kas nav piesprausta, tiek rādīta tikai tā monitora Dock, kurā ir tās logs, un piesprausta lietotnes darbības atzīme tiek rādīta tikai tur. Kad logs pārvietojas uz citu monitoru, tā lietotne pārvietojas līdzi nākamajā uzdevumu saraksta izmaiņā. Tas kaut ko maina tikai ar vairāk nekā vienu monitoru un ieslēgtu “Rādīt Dock katrā monitorā”.",
  "ada2ba5f": "Katra lietotne katrā monitorā",

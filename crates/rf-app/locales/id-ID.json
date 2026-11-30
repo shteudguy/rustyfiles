@@ -1603,7 +1603,6 @@
  "b2489267": "Tidak ada pengaturan bilah tugas Windows yang diubah. Bilah tugas kembali saat Dock berhenti. Jika Dock mati tiba-tiba, program pembantu kecil (rustyfiles-shellguard.exe) mengembalikannya dalam satu atau dua detik; jika pembantu tidak berjalan, bilah tugas sama sekali tidak disembunyikan.",
  "5d229a97": "Perintah",
  "03ce689b": "Tampilkan Dock di setiap monitor",
- "cda3815c": "Dengan lebih dari satu monitor, setiap monitor mendapat Dock di bagian bawahnya: logo Mulai dan pencarian, aplikasi, jam, dan lonceng. Cuaca, ikon baki, serta tombol jaringan dan volume tetap di Dock monitor utama. Pada monitor sempit, kolom pencarian menjadi tombol lebih dulu, lalu lonceng dihilangkan. Jika nonaktif, atau dengan satu monitor, Dock hanya ada di monitor utama.",
  "6f1274ed": "Monitor mana menampilkan aplikasi mana",
  "2cb70287": "Setiap aplikasi di setiap monitor: setiap Dock menampilkan aplikasi yang disematkan dan setiap aplikasi yang berjalan. Di monitor tempat jendela berada: aplikasi yang disematkan tetap ada di setiap Dock; aplikasi berjalan yang tidak disematkan hanya tampil di Dock monitor tempat jendelanya berada, dan tanda berjalan aplikasi yang disematkan hanya tampil di sana. Saat jendela pindah ke monitor lain, aplikasinya ikut pada perubahan daftar tugas berikutnya. Ini hanya berpengaruh dengan lebih dari satu monitor dan \"Tampilkan Dock di setiap monitor\" aktif.",
  "ada2ba5f": "Setiap aplikasi di setiap monitor",

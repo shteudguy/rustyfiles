@@ -1603,7 +1603,6 @@
  "b2489267": "Tiada tetapan bar tugas Windows diubah. Bar tugas kembali apabila Dock berhenti. Jika Dock mati secara tidak dijangka, program pembantu kecil (rustyfiles-shellguard.exe) mengembalikannya dalam masa satu atau dua saat; jika pembantu tidak berjalan, bar tugas langsung tidak disembunyikan.",
  "5d229a97": "Arahan",
  "03ce689b": "Tunjukkan Dock pada setiap monitor",
- "cda3815c": "Dengan lebih daripada satu monitor, setiap monitor mendapat Dock di bahagian bawahnya: logo Mula dan carian, apl, jam dan loceng. Cuaca, ikon dulang serta butang rangkaian dan kelantangan kekal dalam Dock pada monitor utama. Pada monitor yang sempit, medan carian menjadi butang dahulu, kemudian loceng hilang. Apabila dimatikan, atau dengan satu monitor, Dock hanya pada monitor utama.",
  "6f1274ed": "Monitor mana menunjukkan apl mana",
  "2cb70287": "Setiap apl pada setiap monitor: setiap Dock menunjukkan apl yang disemat dan setiap apl yang sedang berjalan. Pada monitor tempat tetingkap berada: apl yang disemat kekal pada setiap Dock; apl berjalan yang tidak disemat hanya dipaparkan pada Dock monitor tempat tetingkapnya berada, dan tanda berjalan apl yang disemat hanya dipaparkan di situ. Apabila tetingkap berpindah ke monitor lain, aplnya mengikut pada perubahan senarai tugas seterusnya. Ia hanya mengubah sesuatu dengan lebih daripada satu monitor dan \"Tunjukkan Dock pada setiap monitor\" dihidupkan.",
  "ada2ba5f": "Setiap apl pada setiap monitor",

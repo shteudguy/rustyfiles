@@ -1603,7 +1603,6 @@
  "b2489267": "Nessuna impostazione della barra delle applicazioni di Windows viene modificata. La barra torna quando il Dock si ferma. Se il Dock termina in modo imprevisto, un piccolo programma di supporto (rustyfiles-shellguard.exe) la ripristina entro un secondo o due; se il programma di supporto non è in esecuzione, la barra non viene nascosta affatto.",
  "5d229a97": "Comando",
  "03ce689b": "Mostra il Dock su ogni monitor",
- "cda3815c": "Con più di un monitor, ogni monitor ha un Dock nella parte inferiore: il logo Start e la ricerca, le app, l'orologio e la campanella. Il meteo, le icone dell'area di notifica e i pulsanti di rete e volume restano nel Dock del monitor principale. Su un monitor stretto il campo di ricerca diventa prima un pulsante, poi scompare la campanella. Se disattivato, o con un solo monitor, il Dock è solo sul monitor principale.",
  "6f1274ed": "Quale monitor mostra quali app",
  "2cb70287": "Ogni app su ogni monitor: ogni Dock mostra le app fissate e tutte le app in esecuzione. Sul monitor della finestra: le app fissate restano su ogni Dock; un'app in esecuzione non fissata compare solo nel Dock del monitor su cui si trova la sua finestra, e l'indicatore di esecuzione di un'app fissata compare solo lì. Quando una finestra passa a un altro monitor, la sua app la segue alla successiva modifica dell'elenco attività. Ha effetto solo con più di un monitor e \"Mostra il Dock su ogni monitor\" attivo.",
  "ada2ba5f": "Ogni app su ogni monitor",

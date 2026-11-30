@@ -1603,7 +1603,6 @@
  "b2489267": "Asnjë cilësim i shiritit të detyrave të Windows nuk ndryshohet. Shiriti i detyrave kthehet kur Dock-u ndalon. Nëse Dock-u vdes papritur, një program i vogël ndihmës (rustyfiles-shellguard.exe) e kthen brenda një a dy sekondash; nëse ndihmësi nuk punon, shiriti i detyrave nuk fshihet fare.",
  "5d229a97": "Komanda",
  "03ce689b": "Shfaq Dock-un në çdo monitor",
- "cda3815c": "Me më shumë se një monitor, çdo monitor merr një Dock në fund: logon Fillimi dhe kërkimin, aplikacionet, orën dhe zilen. Moti, ikonat e tabakasë dhe butonat e rrjetit e të volumit mbeten në Dock-un e monitorit kryesor. Në një monitor të ngushtë, fusha e kërkimit bëhet buton së pari, pastaj zilja hiqet. Kur është joaktiv, ose me një monitor, Dock-u është vetëm në monitorin kryesor.",
  "6f1274ed": "Cili monitor shfaq cilat aplikacione",
  "2cb70287": "Çdo aplikacion në çdo monitor: çdo Dock shfaq aplikacionet e fiksuara dhe çdo aplikacion në punë. Në monitorin ku është dritarja: aplikacionet e fiksuara mbeten në çdo Dock; një aplikacion në punë që nuk është i fiksuar shfaqet vetëm në Dock-un e monitorit ku është dritarja e tij, dhe shenja e punës e një aplikacioni të fiksuar shfaqet vetëm aty. Kur një dritare kalon në një monitor tjetër, aplikacioni i saj shkon me të në ndryshimin tjetër të listës së detyrave. Ndryshon diçka vetëm me më shumë se një monitor dhe “Shfaq Dock-un në çdo monitor” aktiv.",
  "ada2ba5f": "Çdo aplikacion në çdo monitor",

@@ -1603,7 +1603,6 @@
  "b2489267": "Nicio setare a barei de activități Windows nu este modificată. Bara de activități revine când Dock-ul se oprește. Dacă Dock-ul se oprește neașteptat, un mic program ajutător (rustyfiles-shellguard.exe) o readuce în una-două secunde; dacă programul ajutător nu rulează, bara de activități nu este deloc ascunsă.",
  "5d229a97": "Comandă",
  "03ce689b": "Afișare Dock pe fiecare monitor",
- "cda3815c": "Cu mai multe monitoare, fiecare monitor primește un Dock în partea de jos: sigla Start și căutarea, aplicațiile, ceasul și clopoțelul. Vremea, pictogramele din bara de sistem și butoanele de rețea și volum rămân în Dock-ul de pe monitorul principal. Pe un monitor îngust, câmpul de căutare devine mai întâi buton, apoi clopoțelul dispare. Dezactivat, sau cu un singur monitor, Dock-ul este doar pe monitorul principal.",
  "6f1274ed": "Ce aplicații afișează fiecare monitor",
  "2cb70287": "Toate aplicațiile pe fiecare monitor: fiecare Dock afișează aplicațiile fixate și toate aplicațiile în execuție. Pe monitorul unde se află fereastra: aplicațiile fixate rămân pe fiecare Dock; o aplicație în execuție care nu este fixată apare doar în Dock-ul monitorului pe care se află fereastra ei, iar marcajul de execuție al unei aplicații fixate apare doar acolo. Când o fereastră se mută pe alt monitor, aplicația ei o urmează la următoarea schimbare a listei de activități. Schimbă ceva doar cu mai multe monitoare și cu „Afișare Dock pe fiecare monitor” activat.",
  "ada2ba5f": "Toate aplicațiile pe fiecare monitor",

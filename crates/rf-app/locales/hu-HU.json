@@ -1603,7 +1603,6 @@
  "b2489267": "A Windows tálcabeállításai nem módosulnak. A tálca visszatér, amikor a Dock leáll. Ha a Dock váratlanul leáll, egy kis segédprogram (rustyfiles-shellguard.exe) egy-két másodpercen belül visszahozza; ha a segédprogram nem fut, a tálca egyáltalán nincs elrejtve.",
  "5d229a97": "Parancs",
  "03ce689b": "A Dock megjelenítése minden monitoron",
- "cda3815c": "Egynél több monitor esetén minden monitor alján megjelenik egy Dock: a Start logó és a keresés, az alkalmazások, az óra és a csengő. Az időjárás, a tálcaikonok, valamint a hálózat- és hangerőgombok a fő monitor Dockjában maradnak. Keskeny monitoron a keresőmező előbb gombbá válik, majd a csengő marad el. Kikapcsolva, vagy egy monitor esetén a Dock csak a fő monitoron van.",
  "6f1274ed": "Melyik monitoron mely alkalmazások jelennek meg",
  "2cb70287": "Minden alkalmazás minden monitoron: minden Dock a rögzített és az összes futó alkalmazást mutatja. Azon a monitoron, amelyen az ablak van: a rögzített alkalmazások minden Dockon megmaradnak; a nem rögzített futó alkalmazás csak annak a monitornak a Dockján jelenik meg, amelyen az ablaka van, és a rögzített alkalmazás futásjelzője is csak ott látszik. Ha egy ablak másik monitorra kerül, az alkalmazása is vele megy a feladatlista következő változásakor. Csak egynél több monitor és a bekapcsolt „A Dock megjelenítése minden monitoron” mellett változtat bármit.",
  "ada2ba5f": "Minden alkalmazás minden monitoron",

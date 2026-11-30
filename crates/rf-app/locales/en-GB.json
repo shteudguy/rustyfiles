@@ -1603,7 +1603,6 @@
  "b2489267": "No Windows taskbar setting is changed. The taskbar comes back when the Dock stops. If the Dock dies unexpectedly, a small helper program (rustyfiles-shellguard.exe) brings it back within a second or two; if the helper is not running, the taskbar is not hidden at all.",
  "5d229a97": "Command",
  "03ce689b": "Show the dock on every monitor",
- "cda3815c": "With more than one monitor, every monitor gets a dock at its bottom: the Start logo and search, the apps, the clock and the bell. The weather, the tray icons and the network and volume buttons stay in the dock on the main monitor. On a narrow monitor the search field becomes a button first, then the bell goes. Off, or with one monitor, the dock is on the main monitor only.",
  "6f1274ed": "Which monitor shows which apps",
  "2cb70287": "Every app on every monitor: each dock shows the pinned apps and every running app. On the monitor the window is on: pinned apps stay on every dock; a running app that is not pinned shows only on the dock of the monitor its window is on, and a pinned app's running mark shows only there. When a window moves to another monitor its app goes with it at the next change of the task list. It only changes anything with more than one monitor and \"Show the dock on every monitor\" on.",
  "ada2ba5f": "Every app on every monitor",
@@ -2321,5 +2320,8 @@
  "82813838": "What a drag without Ctrl or Shift does. Ctrl always copies, Shift always moves.",
  "92e6a753": "As Windows does: move on the same drive, copy to another",
  "a229717d": "Always move",
- "b1599cfc": "Always copy"
+ "b1599cfc": "Always copy",
+ "a62108e5": "Show Start, search, apps and a clock at the bottom of each monitor. Weather stays on the main monitor. On narrow screens, search collapses to a button and the bell hides if needed.",
+ "359abea7": "Show the notification area on other monitors",
+ "fca0e321": "When the Dock is on every monitor, show app tray icons and system buttons on each one. Hidden icons and menus open on the monitor you click."
 }

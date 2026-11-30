@@ -222,9 +222,9 @@ pub(super) fn toggle_made(id: PanelId, mon: MonId, cx: &mut App) {
         super::toggle(id, mon, cx);
         return;
     }
-    if !MAKING.with(|m| m.borrow_mut().begin(id.0)) {
-        return;
-    }
+    if !MAKING.with(|m| m.borrow_mut().begin(id.0)) { return; }
+    host_global(cx).want_mon = mon;
+    host::force_active(mon, cx);
     // Not made yet: made now, from the message loop and not from this click's update, then opened.
     cx.spawn(async move |cx| {
         cx.update(|cx| {

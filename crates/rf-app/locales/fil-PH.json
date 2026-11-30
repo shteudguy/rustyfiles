@@ -1603,7 +1603,6 @@
  "b2489267": "Walang binabagong setting ng taskbar ng Windows. Bumabalik ang taskbar kapag huminto ang Dock. Kung biglang mamatay ang Dock, ibabalik ito ng isang maliit na helper program (rustyfiles-shellguard.exe) sa loob ng isa o dalawang segundo; kung hindi tumatakbo ang helper, hindi talaga itatago ang taskbar.",
  "5d229a97": "Command",
  "03ce689b": "Ipakita ang dock sa bawat monitor",
- "cda3815c": "Kapag higit sa isa ang monitor, may dock sa ibaba ng bawat monitor: ang logo ng Start at paghahanap, mga app, orasan at kampana. Nananatili sa dock ng pangunahing monitor ang lagay ng panahon, mga tray icon at mga button ng network at volume. Sa makitid na monitor, nagiging button muna ang search field, saka mawawala ang kampana. Kapag naka-off, o isang monitor lang, nasa pangunahing monitor lang ang dock.",
  "6f1274ed": "Aling monitor ang nagpapakita ng aling app",
  "2cb70287": "Bawat app sa bawat monitor: ipinapakita ng bawat dock ang mga naka-pin na app at bawat tumatakbong app. Sa monitor na kinaroroonan ng window: nananatili sa bawat dock ang mga naka-pin na app; ang tumatakbong app na hindi naka-pin ay lumalabas lang sa dock ng monitor na kinaroroonan ng window nito, at ang marka ng pagtakbo ng naka-pin na app ay lumalabas lang doon. Kapag lumipat sa ibang monitor ang window, sumusunod ang app nito sa susunod na pagbabago ng task list. May epekto lang ito kapag higit sa isa ang monitor at naka-on ang \"Ipakita ang dock sa bawat monitor\".",
  "ada2ba5f": "Bawat app sa bawat monitor",

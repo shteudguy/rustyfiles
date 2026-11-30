@@ -1603,7 +1603,6 @@
  "b2489267": "Ingen af Windows' proceslinjeindstillinger ændres. Proceslinjen kommer tilbage, når Dock stopper. Hvis Dock dør uventet, henter et lille hjælpeprogram (rustyfiles-shellguard.exe) den tilbage inden for et sekund eller to; hvis hjælpeprogrammet ikke kører, skjules proceslinjen slet ikke.",
  "5d229a97": "Kommando",
  "03ce689b": "Vis dock på alle skærme",
- "cda3815c": "Med mere end én skærm får hver skærm en dock nederst: Start-logoet og søgning, apps, uret og klokken. Vejret, bakkeikonerne og knapperne til netværk og lyd bliver i dock på hovedskærmen. På en smal skærm bliver søgefeltet først til en knap, derefter forsvinder klokken. Når funktionen er slået fra, eller med én skærm, er dock kun på hovedskærmen.",
  "6f1274ed": "Hvilken skærm viser hvilke apps",
  "2cb70287": "Alle apps på alle skærme: hver dock viser de fastgjorte apps og alle kørende apps. På den skærm, vinduet er på: fastgjorte apps bliver på alle dock; en kørende app, der ikke er fastgjort, vises kun på dock på den skærm, dens vindue er på, og en fastgjort apps kørende mærke vises kun der. Når et vindue flyttes til en anden skærm, følger dets app med ved næste ændring af opgavelisten. Det ændrer kun noget med mere end én skærm og \"Vis dock på alle skærme\" slået til.",
  "ada2ba5f": "Alle apps på alle skærme",

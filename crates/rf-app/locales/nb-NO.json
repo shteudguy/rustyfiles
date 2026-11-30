@@ -1603,7 +1603,6 @@
  "b2489267": "Ingen Windows-oppgavelinjeinnstilling endres. Oppgavelinjen kommer tilbake når Dock stopper. Hvis Dock dør uventet, henter et lite hjelpeprogram (rustyfiles-shellguard.exe) den tilbake i løpet av et sekund eller to. Hvis hjelpeprogrammet ikke kjører, skjules ikke oppgavelinjen i det hele tatt.",
  "5d229a97": "Kommando",
  "03ce689b": "Vis Dock på hver skjerm",
- "cda3815c": "Med mer enn én skjerm får hver skjerm en Dock nederst: Start-logoen og søk, appene, klokken og bjellen. Været, systemfeltikonene og nettverks- og lydknappene blir i Dock på hovedskjermen. På en smal skjerm blir søkefeltet først til en knapp, deretter forsvinner bjellen. Når av, eller med én skjerm, er Dock bare på hovedskjermen.",
  "6f1274ed": "Hvilken skjerm viser hvilke apper",
  "2cb70287": "Alle apper på alle skjermer: hver Dock viser de festede appene og alle apper som kjører. På skjermen vinduet er på: festede apper blir på hver Dock. En app som kjører og ikke er festet, vises bare på Dock til skjermen vinduet er på, og en festet apps kjøremerke vises bare der. Når et vindu flyttes til en annen skjerm, følger appen med ved neste endring i oppgavelisten. Det endrer noe bare med mer enn én skjerm og «Vis Dock på hver skjerm» på.",
  "ada2ba5f": "Alle apper på alle skjermer",

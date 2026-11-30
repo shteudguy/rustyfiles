@@ -1603,7 +1603,6 @@
  "b2489267": "Er wordt geen enkele taakbalkinstelling van Windows gewijzigd. De taakbalk komt terug als de Dock stopt. Als de Dock onverwacht stopt, brengt een klein hulpprogramma (rustyfiles-shellguard.exe) hem binnen een seconde of twee terug; als het hulpprogramma niet draait, wordt de taakbalk helemaal niet verborgen.",
  "5d229a97": "Opdracht",
  "03ce689b": "De Dock op elke monitor tonen",
- "cda3815c": "Met meer dan één monitor krijgt elke monitor onderaan een Dock: het Start-logo en zoeken, de apps, de klok en de bel. Het weer, de systeemvakpictogrammen en de netwerk- en volumeknoppen blijven in de Dock op de hoofdmonitor. Op een smalle monitor wordt het zoekveld eerst een knop, daarna verdwijnt de bel. Uit, of met één monitor, staat de Dock alleen op de hoofdmonitor.",
  "6f1274ed": "Welke monitor welke apps toont",
  "2cb70287": "Elke app op elke monitor: elke Dock toont de vastgemaakte apps en elke actieve app. Op de monitor waarop het venster staat: vastgemaakte apps blijven op elke Dock; een actieve app die niet is vastgemaakt, verschijnt alleen op de Dock van de monitor waarop het venster staat, en de actief-markering van een vastgemaakte app verschijnt alleen daar. Als een venster naar een andere monitor gaat, gaat de app mee bij de volgende wijziging van de takenlijst. Het verandert alleen iets met meer dan één monitor en ‘De Dock op elke monitor tonen’ aan.",
  "ada2ba5f": "Elke app op elke monitor",

@@ -1603,7 +1603,6 @@
  "b2489267": "Žiadne nastavenie panela úloh Windowsu sa nemení. Panel úloh sa vráti po zastavení Docku. Ak Dock neočakávane skončí, malý pomocný program (rustyfiles-shellguard.exe) ho vráti do sekundy či dvoch; ak pomocný program nebeží, panel úloh sa vôbec neskryje.",
  "5d229a97": "Príkaz",
  "03ce689b": "Zobraziť Dock na každom monitore",
- "cda3815c": "Pri viac ako jednom monitore dostane každý monitor Dock v dolnej časti: logo Štart a vyhľadávanie, aplikácie, hodiny a zvonček. Počasie, ikony oznamovacej oblasti a tlačidlá siete a hlasitosti zostávajú v Docku na hlavnom monitore. Na úzkom monitore sa najprv vyhľadávacie pole zmení na tlačidlo, potom zmizne zvonček. Pri vypnutí alebo s jedným monitorom je Dock iba na hlavnom monitore.",
  "6f1274ed": "Ktorý monitor zobrazuje ktoré aplikácie",
  "2cb70287": "Každá aplikácia na každom monitore: každý Dock zobrazuje pripnuté aplikácie a každú spustenú aplikáciu. Na monitore, na ktorom je okno: pripnuté aplikácie zostávajú na každom Docku; spustená aplikácia, ktorá nie je pripnutá, sa zobrazí iba v Docku monitora, na ktorom je jej okno, a značka spustenia pripnutej aplikácie sa zobrazí iba tam. Keď sa okno presunie na iný monitor, jeho aplikácia ho nasleduje pri najbližšej zmene zoznamu úloh. Niečo mení iba pri viac ako jednom monitore a zapnutej možnosti „Zobraziť Dock na každom monitore“.",
  "ada2ba5f": "Každá aplikácia na každom monitore",

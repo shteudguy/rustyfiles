@@ -1603,7 +1603,6 @@
  "b2489267": "Mitään Windowsin tehtäväpalkin asetusta ei muuteta. Tehtäväpalkki palaa, kun Dock pysähtyy. Jos Dock kuolee odottamatta, pieni apuohjelma (rustyfiles-shellguard.exe) palauttaa sen sekunnin tai kahden kuluessa; jos apuohjelma ei ole käynnissä, tehtäväpalkkia ei piiloteta lainkaan.",
  "5d229a97": "Komento",
  "03ce689b": "Näytä Dock jokaisella näytöllä",
- "cda3815c": "Kun näyttöjä on useita, jokaisen näytön alareunaan tulee Dock: Käynnistä-logo ja haku, sovellukset, kello ja ilmoituskello. Sää, ilmaisinalueen kuvakkeet sekä verkko- ja äänipainikkeet pysyvät päänäytön Dockissa. Kapealla näytöllä hakukentästä tulee ensin painike, sitten ilmoituskello poistuu. Pois päältä tai yhden näytön kanssa Dock on vain päänäytöllä.",
  "6f1274ed": "Mikä näyttö näyttää mitkä sovellukset",
  "2cb70287": "Kaikki sovellukset kaikilla näytöillä: jokainen Dock näyttää kiinnitetyt sovellukset ja kaikki käynnissä olevat sovellukset. Näytöllä, jolla ikkuna on: kiinnitetyt sovellukset pysyvät jokaisessa Dockissa; käynnissä oleva kiinnittämätön sovellus näkyy vain sen näytön Dockissa, jolla sen ikkuna on, ja kiinnitetyn sovelluksen käynnissäolomerkki näkyy vain siellä. Kun ikkuna siirtyy toiselle näytölle, sen sovellus seuraa mukana tehtäväluettelon seuraavassa muutoksessa. Sillä on vaikutusta vain, kun näyttöjä on useita ja \"Näytä Dock jokaisella näytöllä\" on päällä.",
  "ada2ba5f": "Kaikki sovellukset kaikilla näytöillä",

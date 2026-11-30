@@ -1603,7 +1603,6 @@
  "b2489267": "Nenhuma configuração da barra de tarefas do Windows é alterada. A barra de tarefas volta quando o Dock é encerrado. Se o Dock morrer inesperadamente, um pequeno programa auxiliar (rustyfiles-shellguard.exe) a traz de volta em um ou dois segundos; se o auxiliar não estiver em execução, a barra de tarefas não é ocultada.",
  "5d229a97": "Comando",
  "03ce689b": "Mostrar o Dock em todos os monitores",
- "cda3815c": "Com mais de um monitor, cada monitor recebe um Dock na parte inferior: o logotipo Início e a pesquisa, os aplicativos, o relógio e o sino. O clima, os ícones da bandeja e os botões de rede e volume ficam no Dock do monitor principal. Em um monitor estreito, o campo de pesquisa vira um botão primeiro, depois o sino some. Desativado, ou com um monitor, o Dock fica só no monitor principal.",
  "6f1274ed": "Qual monitor mostra quais aplicativos",
  "2cb70287": "Todos os aplicativos em todos os monitores: cada Dock mostra os aplicativos fixados e todos os aplicativos em execução. No monitor em que a janela está: os aplicativos fixados ficam em todos os Docks; um aplicativo em execução que não está fixado aparece só no Dock do monitor em que sua janela está, e a marca de execução de um aplicativo fixado aparece só ali. Quando uma janela vai para outro monitor, seu aplicativo vai junto na próxima mudança da lista de tarefas. Só altera algo com mais de um monitor e \"Mostrar o Dock em todos os monitores\" ativado.",
  "ada2ba5f": "Todos os aplicativos em todos os monitores",

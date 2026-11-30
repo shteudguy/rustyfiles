@@ -1603,7 +1603,6 @@
  "b2489267": "Geen Windows-taakbalkinstelling word verander nie. Die taakbalk kom terug as die Dock stop. As die Dock onverwags sterf, bring 'n klein hulpprogram (rustyfiles-shellguard.exe) dit binne 'n sekonde of twee terug; as die hulpprogram nie loop nie, is die taakbalk glad nie versteek nie.",
  "5d229a97": "Opdrag",
  "03ce689b": "Wys die Dock op elke monitor",
- "cda3815c": "Met meer as een monitor kry elke monitor 'n Dock onderaan: die Begin-logo en soek, die programme, die horlosie en die klokkie. Die weer, die systeemhoekikone en die netwerk- en volumeknoppies bly in die Dock op die hoofmonitor. Op 'n smal monitor word die soekveld eers 'n knoppie, dan verdwyn die klokkie. As dit af is, of met een monitor, is die Dock slegs op die hoofmonitor.",
  "6f1274ed": "Watter monitor watter programme wys",
  "2cb70287": "Elke program op elke monitor: elke Dock wys die vasgespelde programme en elke lopende program. Op die monitor waarop die venster is: vasgespelde programme bly op elke Dock; 'n lopende program wat nie vasgespeld is nie, wys net op die Dock van die monitor waarop sy venster is, en 'n vasgespelde program se loopmerk wys net daar. As 'n venster na 'n ander monitor skuif, gaan sy program saam met die volgende verandering van die taaklys. Dit verander net iets met meer as een monitor en \"Wys die Dock op elke monitor\" aan.",
  "ada2ba5f": "Elke program op elke monitor",

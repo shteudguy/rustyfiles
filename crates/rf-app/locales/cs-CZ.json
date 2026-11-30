@@ -1603,7 +1603,6 @@
  "b2489267": "Žádné nastavení hlavního panelu Windows se nemění. Po zastavení Docku se hlavní panel vrátí. Pokud Dock neočekávaně skončí, malý pomocný program (rustyfiles-shellguard.exe) ho za vteřinu či dvě vrátí; pokud pomocný program neběží, hlavní panel se vůbec neskryje.",
  "5d229a97": "Příkaz",
  "03ce689b": "Zobrazit Dock na každém monitoru",
- "cda3815c": "Při více monitorech dostane každý monitor Dock u svého spodního okraje: logo Start a hledání, aplikace, hodiny a zvonek. Počasí, ikony oznamovací oblasti a tlačítka sítě a hlasitosti zůstanou v Docu na hlavním monitoru. Na úzkém monitoru se vyhledávací pole nejprve změní na tlačítko, pak zmizí zvonek. Když je vypnuto nebo s jedním monitorem, je Dock jen na hlavním monitoru.",
  "6f1274ed": "Který monitor zobrazuje které aplikace",
  "2cb70287": "Každá aplikace na každém monitoru: každý Dock zobrazuje připnuté aplikace i každou spuštěnou aplikaci. Na monitoru, na kterém je okno: připnuté aplikace zůstávají na každém Docu; spuštěná aplikace, která není připnutá, se zobrazí jen v Docu monitoru, na kterém je její okno, a značka běžící připnuté aplikace se zobrazí jen tam. Když se okno přesune na jiný monitor, jeho aplikace jde s ním při další změně seznamu úloh. Něco změní jen při více monitorech a zapnutém „Zobrazit Dock na každém monitoru“.",
  "ada2ba5f": "Každá aplikace na každém monitoru",

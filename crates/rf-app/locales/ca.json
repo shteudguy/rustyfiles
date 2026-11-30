@@ -1603,7 +1603,6 @@
  "b2489267": "No es canvia cap opció de la barra de tasques del Windows. La barra de tasques torna quan el Dock s’atura. Si el Dock mor inesperadament, un petit programa auxiliar (rustyfiles-shellguard.exe) la restaura en un o dos segons; si l’auxiliar no s’està executant, la barra de tasques no s’amaga en absolut.",
  "5d229a97": "Ordre",
  "03ce689b": "Mostra el Dock a tots els monitors",
- "cda3815c": "Amb més d’un monitor, cada monitor té un Dock a la part inferior: el logotip d’Inici i la cerca, les aplicacions, el rellotge i la campana. El temps, les icones de la safata i els botons de xarxa i de volum es queden al Dock del monitor principal. En un monitor estret, el camp de cerca es converteix primer en un botó i després desapareix la campana. Si està desactivat, o amb un sol monitor, el Dock només és al monitor principal.",
  "6f1274ed": "Quin monitor mostra quines aplicacions",
  "2cb70287": "Totes les aplicacions a tots els monitors: cada Dock mostra les aplicacions fixades i totes les aplicacions en execució. Al monitor on és la finestra: les aplicacions fixades es queden a tots els Docks; una aplicació en execució que no està fixada només es mostra al Dock del monitor on és la seva finestra, i l’indicador d’execució d’una aplicació fixada només s’hi mostra. Quan una finestra passa a un altre monitor, la seva aplicació l’acompanya en el proper canvi de la llista de tasques. Només canvia alguna cosa amb més d’un monitor i amb «Mostra el Dock a tots els monitors» activat.",
  "ada2ba5f": "Totes les aplicacions a tots els monitors",
