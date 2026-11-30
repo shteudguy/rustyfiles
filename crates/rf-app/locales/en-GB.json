@@ -2297,5 +2297,8 @@
  "68ae5674": "Today's date",
  "72c9b034": "{n} counter ({n:03} pads with zeros) · {name} original name · {ext} extension · {date} modified, {created} created, {today} today's date (YYYY-MM-DD)",
  "3511f646": "Preview size",
- "11ffe062": "The window previews that open when the pointer rests on an app in the Dock."
+ "11ffe062": "The window previews that open when the pointer rests on an app in the Dock.",
+ "a62108e5": "Show Start, search, apps and a clock at the bottom of each monitor. Weather stays on the main monitor. On narrow screens, search collapses to a button and the bell hides if needed.",
+ "359abea7": "Show the notification area on other monitors",
+ "fca0e321": "When the Dock is on every monitor, show app tray icons and system buttons on each one. Hidden icons and menus open on the monitor you click."
 }
