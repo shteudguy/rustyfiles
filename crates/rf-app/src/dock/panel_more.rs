@@ -131,7 +131,7 @@ fn create(id: PanelId, mon: MonId, cx: &mut App) -> bool {
         return super::tray_panel::create(mon, cx);
     }
     if id == super::eject_panel::EJECT {
-        return super::eject_panel::create(cx);
+        return super::eject_panel::create(mon, cx);
     }
     let Some((scale, _)) = host::monitor_work(cx) else { return false };
     let Some(near) = host::visible_glass_rect(Kind::Right, cx) else { return false };

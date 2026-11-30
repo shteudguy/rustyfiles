@@ -279,6 +279,27 @@ pub fn has_seconds(pattern: &str) -> bool {
     time_field(pattern, 's').is_some()
 }
 
+pub fn without_seconds(pattern: &str) -> String {
+    let mut formatted = pattern.to_owned();
+    while let Some(seconds) = time_field(&formatted, 's') {
+        let prefix = &formatted[..seconds.start];
+        let suffix = &formatted[seconds.end..];
+        let punctuation = |text: &str| !text.chars().any(char::is_alphanumeric);
+        let start = time_field(prefix, 'm')
+            .filter(|minutes| punctuation(&prefix[minutes.end..]))
+            .map_or_else(|| prefix.trim_end().len(), |minutes| minutes.end);
+        let end = if start == 0 {
+            time_field(suffix, 'm')
+                .filter(|minutes| punctuation(&suffix[..minutes.start]))
+                .map_or(seconds.end, |minutes| seconds.end + minutes.start)
+        } else {
+            seconds.end
+        };
+        formatted.replace_range(start..end, "");
+    }
+    if formatted.trim().is_empty() { "HH:mm".to_owned() } else { formatted.trim().to_owned() }
+}
+
 pub fn with_seconds(pattern: &str) -> String {
     if has_seconds(pattern) {
         return pattern.to_owned();
@@ -537,6 +558,11 @@ mod tests {
         assert!(!has_seconds("h:mm 's o''clock' tt"));
         assert_eq!(with_seconds("h:mm 's o''clock' tt"), "h:mm:ss 's o''clock' tt");
         assert_eq!(with_seconds("hh'.'m tt"), "hh'.'m'.'ss tt");
+        assert_eq!(without_seconds("H:mm:ss"), "H:mm");
+        assert_eq!(without_seconds("h.mm.ss tt"), "h.mm tt");
+        assert_eq!(without_seconds("h:mm 's o''clock' tt"), "h:mm 's o''clock' tt");
+        assert_eq!(without_seconds("tt hh'.'m'.'ss"), "tt hh'.'m");
+        assert_eq!(without_seconds("ss:mm"), "mm");
         assert_eq!(with_seconds("HH.mm"), "HH.mm.ss", "the separator between hours and minutes is reused");
         assert_eq!(with_seconds("HH:mm:ss"), "HH:mm:ss", "already has seconds");
         assert_eq!(with_seconds("h:mm:ss tt"), "h:mm:ss tt");

@@ -164,7 +164,7 @@ impl TrayState {
     }
 
     fn icon_of(&self, mon: host::MonId, src: Source) -> Option<usize> {
-        let layout = self.monitor_layouts.get(&mon).or_else(|| self.monitor_layouts.get(&host::MonId::HOME));
+        let layout = self.monitor_layouts.get(&mon);
         match src {
             Source::Strip(j) => layout?.lay.visible.get(j).copied(),
             Source::Overflow(k) => layout?.lay.overflow.get(k).copied(),
@@ -189,7 +189,7 @@ impl TrayState {
     fn key_at_stop_on(&self, mon: host::MonId, stop: usize) -> Option<IconKey> {
         self.monitor_layouts
             .get(&mon)
-            .or_else(|| self.monitor_layouts.get(&host::MonId::HOME))?
+            ?
             .lay
             .visible
             .get(stop)
@@ -200,7 +200,7 @@ impl TrayState {
     /// The keyboard's ring stays on its icon when the icons move; when its icon is gone it stays at the nearest stop.
     fn follow_ring(&mut self) {
         let Some(mut k) = self.kb else { return };
-        let Some(layout) = self.monitor_layouts.get(&k.mon).or_else(|| self.monitor_layouts.get(&host::MonId::HOME)) else { return };
+        let Some(layout) = self.monitor_layouts.get(&k.mon) else { return };
         let n = layout.lay.visible.len();
         let stops = ts::stops(n, layout.lay.chevron);
         let following = k.on.and_then(|key| layout.lay.visible.iter().position(|&i| self.icons().get(i).is_some_and(|ic| ic.key == key)));
@@ -422,7 +422,9 @@ fn after_change(cx: &mut App) {
         }
     }
     if overflow_rect(cx).is_some() {
-        if gone {
+        let open_mon = host::active(cx);
+        let layout_present = cx.try_global::<TrayState>().is_some_and(|state| state.monitor_layouts.contains_key(&open_mon));
+        if gone || !layout_present {
             // the host went away under an open panel
             super::panel::close(CloseCause::LayoutChanged, cx);
         } else {
@@ -449,7 +451,7 @@ fn sync_monitor_layouts(cx: &mut App) {
         }
         let Some((monitor_scale, work)) = host::monitor_work_on(mon, cx) else { continue };
         let scale = monitor_scale.max(0.01);
-        let unit = host::dock_unit_on(mon, cx).unwrap_or(scale * host::size_on(mon, cx)).max(0.01);
+        let unit = current_dock_unit(scale, host::size_on(mon, cx));
         let glass_width = host::current_glass_rect_on(mon, Kind::Right, cx).map_or(0.0, |glass| glass.width() as f32 / scale);
         layouts.insert(mon, monitor_layout_for(&ordered, &hidden, work.width() as f32, work.height() as f32, scale, unit, glass_width * scale));
     }
@@ -484,6 +486,10 @@ fn monitor_layout_for(
     let strip_limit = ts::strip_limit(work_width / unit);
     let limits = ts::OvfLimits::for_work(work_width / scale, work_height / scale).at_least(glass_width / scale);
     MonitorLayout { lay: ts::layout(ordered, hidden, strip_limit), strip_limit, limits, scale, unit }
+}
+
+fn current_dock_unit(scale: f32, size: f32) -> f32 {
+    (scale.max(0.01) * size.max(0.01)).max(0.01)
 }
 
 /// What a refresh does.
@@ -645,6 +651,20 @@ pub fn report_rects(cx: &App) {
     let Some(snap) = &st.snap else { return };
     let Some(home) = monitor_layout(st, host::MonId::HOME) else { return };
     let Some((glass, unit)) = glass_and_unit(cx) else { return };
+    let open_panel = overflow_rect(cx).and_then(|panel| monitor_layout(st, host::active(cx)).map(|layout| (host::active(cx), layout, panel)));
+    let rects = reported_rects(snap, home, glass, unit, open_panel);
+    if SENT.with(|s| s.borrow_mut().changed(&rects)) {
+        tray_source::report_icon_rects(&rects);
+    }
+}
+
+fn reported_rects(
+    snap: &TraySnapshot,
+    home: &MonitorLayout,
+    glass: Rect,
+    unit: f32,
+    open_panel: Option<(host::MonId, &MonitorLayout, Rect)>,
+) -> Vec<(IconKey, Rect)> {
     let chevron = ts::chevron_rect(glass, unit, home.lay.visible.len());
     let mut icon_rects = HashMap::with_capacity(snap.icons.len());
     for (j, &i) in home.lay.visible.iter().enumerate() {
@@ -653,24 +673,20 @@ pub fn report_rects(cx: &App) {
     for &i in &home.lay.overflow {
         icon_rects.insert(i, chevron);
     }
-    if overflow_rect(cx).is_some() && host::active(cx).is_home() {
-        if let Some(panel_layout) = monitor_layout(st, host::MonId::HOME) {
-            for (k, &i) in panel_layout.lay.overflow.iter().enumerate() {
-                if let Some(rect) = source_rect_on(host::MonId::HOME, Source::Overflow(k), cx) {
-                    icon_rects.insert(i, rect);
-                }
+    if let Some((mon, layout, panel)) = open_panel
+        && mon.is_home()
+    {
+        for (k, &i) in layout.lay.overflow.iter().enumerate() {
+            if let Some(rect) = source_rect_in(layout, Source::Overflow(k), glass, Some(panel)) {
+                icon_rects.insert(i, rect);
             }
         }
     }
-    let rects: Vec<(IconKey, Rect)> = snap
-        .icons
+    snap.icons
         .iter()
         .enumerate()
         .map(|(i, icon)| (icon.key, icon_rects.get(&i).copied().unwrap_or(chevron)))
-        .collect();
-    if SENT.with(|s| s.borrow_mut().changed(&rects)) {
-        tray_source::report_icon_rects(&rects);
-    }
+        .collect()
 }
 
 // ---------------------------------------------------------------- drawing
@@ -902,9 +918,8 @@ pub fn overflow_key_click_on(mon: host::MonId, key: IconKey, kind: ClickKind, cx
 }
 
 /// The island's glass (the tip's tone is the island's).
-pub fn island_glass(cx: &App) -> Option<std::rc::Rc<RefCell<super::backdrop::IslandGlass>>> {
-    // (without a tray host the island's own controls still have tips: the home dock's right island, issue 147)
-    let right = host::right_islands(cx).into_iter().next().or_else(|| host::right_island_on(host::MonId::HOME, cx))?;
+pub fn island_glass_on(mon: host::MonId, cx: &App) -> Option<std::rc::Rc<RefCell<super::backdrop::IslandGlass>>> {
+    let right = host::right_island_on(mon, cx)?;
     Some(right.read(cx).island_glass())
 }
 
@@ -946,7 +961,7 @@ fn tip_anchor(mon: host::MonId, src: Source, cx: &App) -> Option<super::tray_tip
         Source::Overflow(_) => rect.top,
         _ => glass_and_unit_on(mon, cx).map_or(rect.top, |(glass, _)| glass.top.min(rect.top)),
     };
-    (!text.is_empty()).then_some(super::tray_tip::Anchor { key, text, rect, clear_top })
+    (!text.is_empty()).then_some(super::tray_tip::Anchor { mon, key, text, rect, clear_top })
 }
 
 /// A button went down on a source.
@@ -1004,9 +1019,10 @@ fn poll_once(cx: &mut App) -> bool {
             true
         }
         Step::DragBegan => {
+            let source_mon = ps.mon;
             cx.update_global::<TrayState, _>(|s, _| {
                 s.press = Some(ps);
-                s.drag = Some(Drag { key, source_mon: ps.mon, target_mon: ps.mon, target: DropTarget::Nowhere });
+                s.drag = Some(Drag { key, source_mon, target_mon: source_mon, target: DropTarget::Nowhere });
             });
             super::tray_tip::block(true, cx);
             true
@@ -1294,7 +1310,10 @@ pub fn key_down(ev: &KeyDownEvent, cx: &mut App) -> bool {
 #[cfg(test)]
 mod tests {
     // (not `super::*`: that would bring in the toolkit's own `test` attribute, which shadows the standard one)
-    use super::{Arrangement, Arc, Dest, DropTarget, Drag, HashMap, IconKey, Instant, Keyboard, Layout, MonitorLayout, Mutex, Source, StableId, TrayOrder, TrayState, rules, source_rect_in, monitor_layout_for, to_image, tray_source, ts};
+    use super::{
+        Arrangement, Arc, Dest, Drag, DropTarget, HashMap, IconKey, Instant, Keyboard, Layout, MonitorLayout, Mutex, Source, StableId,
+        TrayOrder, TrayState, current_dock_unit, monitor_layout_for, reported_rects, rules, source_rect_in, to_image, tray_source, ts,
+    };
 
     #[test]
     fn with_no_host_a_refresh_does_nothing_and_the_order_file_is_read_only_when_the_first_snapshot_comes() {
@@ -1460,10 +1479,11 @@ mod tests {
 
     #[test]
     fn two_monitor_layouts_keep_capacity_and_rectangles_on_their_own_scale_and_origin() {
-        let ordered: Vec<usize> = (0..12).collect();
+        let ordered: Vec<usize> = (0..64).collect();
         let hidden = vec![false; ordered.len()];
         let primary = monitor_layout_for(&ordered, &hidden, 1920.0, 1080.0, 1.0, 1.0, 500.0);
         let secondary = monitor_layout_for(&ordered, &hidden, 1280.0, 2160.0, 2.0, 2.0, 600.0);
+        assert_eq!(current_dock_unit(2.0, 0.8), 1.6);
         assert!(primary.lay.visible.len() > secondary.lay.visible.len());
         assert!(secondary.lay.overflow.len() > primary.lay.overflow.len());
 
@@ -1479,6 +1499,43 @@ mod tests {
         let secondary_overflow = source_rect_in(&secondary, Source::Overflow(0), secondary_glass, Some(secondary_panel)).unwrap();
         assert!(secondary_overflow.left < 0);
         assert_eq!(secondary_overflow.width(), rf_win::dock::layout::px(ts::OVF_CELL, secondary.scale));
+    }
+
+    #[test]
+    fn a_secondary_overflow_keeps_shell_rects_on_the_primary_chevron() {
+        let mut snap = tray_source::test_snapshot(0);
+        let template = snap.icons[0].clone();
+        while snap.icons.len() < 32 {
+            let index = snap.icons.len();
+            let mut icon = template.clone();
+            icon.key = 1000 + index as u64;
+            icon.id = StableId::from_program(r"C:\Fake\Many.exe", index as u32);
+            snap.icons.push(icon);
+        }
+        let ordered: Vec<usize> = (0..snap.icons.len()).collect();
+        let hidden = vec![false; ordered.len()];
+        let home = monitor_layout_for(&ordered, &hidden, 480.0, 800.0, 1.0, 1.0, 300.0);
+        let secondary = monitor_layout_for(&ordered, &hidden, 1280.0, 2160.0, 2.0, 2.0, 600.0);
+        let home_glass = super::Rect::from_xywh(100, 700, 300, 80);
+        let home_panel = super::Rect::from_xywh(120, 300, 300, 360);
+        let secondary_panel = super::Rect::from_xywh(-1200, 1000, 600, 600);
+        let icon_index = 31;
+        let home_chevron = ts::chevron_rect(home_glass, home.unit, home.lay.visible.len());
+
+        let secondary_open = reported_rects(&snap, &home, home_glass, home.unit, Some((super::host::MonId(1), &secondary, secondary_panel)));
+        assert!(secondary.lay.overflow.contains(&icon_index));
+        assert_eq!(secondary_open[icon_index].1, home_chevron);
+
+        let home_open = reported_rects(
+            &snap,
+            &home,
+            home_glass,
+            home.unit,
+            Some((super::host::MonId::HOME, &home, home_panel)),
+        );
+        let panel_index = home.lay.overflow.iter().position(|index| *index == icon_index).unwrap();
+        let actual_cell = source_rect_in(&home, Source::Overflow(panel_index), home_glass, Some(home_panel)).unwrap();
+        assert_eq!(home_open[icon_index].1, actual_cell);
     }
 
     #[test]

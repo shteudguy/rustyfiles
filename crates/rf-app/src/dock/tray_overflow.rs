@@ -26,7 +26,7 @@ use rf_win::dock::panel::{self as geo, CloseCause};
 use rf_win::dock::tray_strip as ts;
 
 use super::backdrop::IslandGlass;
-use super::host::MonId;
+use super::host::{self, MonId};
 use super::panel_parts::Look;
 use super::tray_source;
 use super::tray_strip::{self, Source, TrayState};
@@ -112,6 +112,7 @@ impl OverflowView {
     // ------------------------------------------------------------------ opening and closing (called by panel.rs)
 
     pub fn on_open(&mut self, _dark: bool, _window: &mut Window, cx: &mut Context<Self>) {
+        self.mon = host::active(cx);
         self.shown = true;
         self.closing = false;
         self.anim = Some((Instant::now(), true));
@@ -124,9 +125,11 @@ impl OverflowView {
     /// The button was pressed again while the panel was shrinking back into its island (`grow_host.rs`): the motion turns round and the
     /// panel is open again as it was.
     pub fn on_reopen(&mut self, window: &mut Window, cx: &mut Context<Self>) {
+        self.mon = host::active(cx);
         self.shown = true;
         self.closing = false;
         self.anim = None;
+        self.reported = tray_strip::overflow_size_on(self.mon, cx);
         window.focus(&self.focus, cx);
         cx.notify();
     }

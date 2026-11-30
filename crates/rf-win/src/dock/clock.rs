@@ -170,9 +170,7 @@ pub fn dock_formats() -> ClockFormats {
     let seconds = windows_registry::CURRENT_USER.open(r"Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced")
         .and_then(|key| key.get_u32("ShowSecondsInSystemClock"))
         .unwrap_or(0);
-    if seconds != 0 {
-        formats.time = super::calendar::with_seconds(&formats.time);
-    }
+    formats.time = if seconds != 0 { super::calendar::with_seconds(&formats.time) } else { super::calendar::without_seconds(&formats.time) };
     formats
 }
 

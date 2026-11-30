@@ -11,7 +11,7 @@ use std::rc::Rc;
 use gpui_kit::*;
 use rf_win::dock::layout::Rect;
 
-use super::{Hooks, PanelId, Side, Slot, host, host_global, open_hidden, panel};
+use super::{Hooks, PanelId, Side, Slot, host_global, open_hidden, panel};
 use crate::dock::host::{self, Kind, MonId};
 use crate::dock::tray_overflow::OverflowView;
 
@@ -43,7 +43,7 @@ impl Hooks for OverflowHooks {
         let _ = self.handle.update(cx, |v, window, cx| v.on_hidden(window, cx));
     }
     fn size(&self, cx: &App) -> (f32, f32) {
-        self.view.read(cx).size(cx)
+        crate::dock::tray_strip::overflow_size_on(host::active(cx), cx)
     }
     fn remove(&self, cx: &mut App) {
         let _ = self.handle.update(cx, |v, window, cx| {
@@ -62,7 +62,7 @@ pub(super) fn create(mon: MonId, cx: &mut App) -> bool {
     let Some(near) = host::visible_glass_rect_on(mon, Kind::Right, cx) else { return false };
     // (the tone of this panel is the right island's, as the calendar's and the bell's)
     let Some(island) = host::right_island_on(mon, cx).map(|right| right.read(cx).island_glass()) else { return false };
-    let display = cx.primary_display().map(|d| d.id());
+    let display = host::right_display_on(mon, cx);
     let isl = island.clone();
     // (the window starts at the size the panel has now: its icons' grid, or the empty panel's text; it is fitted again as they change)
     let size = crate::dock::tray_strip::overflow_size_on(mon, cx);

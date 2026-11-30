@@ -159,9 +159,9 @@ impl RightIsland {
 
     fn refresh_status(&mut self, cx: &mut Context<Self>) {
         self.refresh_controls(cx);
-        let this = cx.entity();
+        let current_island = cx.entity_id();
         for right in super::host::right_islands(cx) {
-            if right != this {
+            if right.entity_id() != current_island {
                 right.update(cx, |right, cx| right.refresh_controls(cx));
             }
         }
@@ -256,7 +256,7 @@ impl RightIsland {
     fn status_poll(&mut self, cx: &mut Context<Self>) -> bool {
         let Some(mut sp) = self.status_press.take() else { return false };
         let cursor = geo::cursor().unwrap_or(sp.press.at);
-        let scale = super::host::dock_unit_on(self.mon, cx).map_or(1.0, |u| u / super::look::dock_size(cx).max(0.01));
+        let scale = super::host::monitor_work_on(self.mon, cx).map_or(1.0, |(scale, _)| scale);
         match ts::step(&mut sp.press, cursor, geo::any_button_down(), scale) {
             Step::Idle => {
                 self.status_press = Some(sp);
@@ -463,7 +463,7 @@ impl RightIsland {
         let b = controls.get(ix)?;
         let d = |v: f32| rf_win::dock::layout::px(v, unit);
         let rect = rf_win::dock::layout::Rect::from_xywh(glass.left + d(b[0]), glass.top + d(b[1] + (super::host::side_height_on(self.mon, cx) - rf_win::dock::layout::SIDE_HEIGHT) / 2.0), d(b[2]), d(b[3]));
-        Some(super::tray_tip::Anchor { key: which.key(), text, rect, clear_top: glass.top.min(rect.top) })
+        Some(super::tray_tip::Anchor { mon: self.mon, key: which.key(), text, rect, clear_top: glass.top.min(rect.top) })
     }
 
     /// The island's glass (the tray strip's tips take its tone).

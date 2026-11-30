@@ -542,6 +542,11 @@ pub fn island_window_on(mon: MonId, kind: Kind, cx: &App) -> Option<(AnyWindowHa
     cx.try_global::<Host>()?.dock(mon)?.placed_of(kind).map(|p| (p.handle, p.hwnd))
 }
 
+pub(super) fn right_display_on(mon: MonId, cx: &mut App) -> Option<DisplayId> {
+    let (island, _) = island_window_on(mon, Kind::Right, cx)?;
+    island.update(cx, |_, window, cx| crate::theme::popup_display(window, cx)).ok().flatten()
+}
+
 /// An island's glass on the active monitor (its tone is the panel's).
 pub fn island_glass(kind: Kind, cx: &App) -> Option<Rc<RefCell<IslandGlass>>> {
     let h = cx.try_global::<Host>()?;
