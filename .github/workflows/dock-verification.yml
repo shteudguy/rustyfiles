@@ -1,0 +1,39 @@
+name: Dock Windows verification
+on:
+  push:
+    branches: [build/dock-verification-20261130]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 115
+    env:
+      CARGO_TERM_COLOR: never
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: dock-windows-msvc-v1
+      - name: Build the Windows x64 application
+        run: cargo build --locked --release -p rf-app --bin rustyfiles
+      - name: Record the tested source and executable
+        shell: pwsh
+        run: |
+          $sha = git rev-parse HEAD^1
+          $exe = 'target/release/rustyfiles.exe'
+          @{ sourceCommit = $sha.Trim(); sha256 = (Get-FileHash $exe).Hash; architecture = 'x86_64-pc-windows-msvc' } |
+            ConvertTo-Json | Set-Content -Encoding utf8 target/release/dock-build.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dock-windows-x64
+          path: |
+            target/release/rustyfiles.exe
+            target/release/dock-build.json
+          if-no-files-found: error
+          retention-days: 5
+      - name: Test Dock behavior
+        run: cargo test --locked --release -p rf-win -p rf-app --lib dock::
